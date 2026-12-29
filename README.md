@@ -1,16 +1,16 @@
 ![Lume — браузер в твоём стиле](img/lume.jpg)
 
 <p align="center">
-  <a href="https://github.com/Shintrix12321/lume-browser/releases/download/v0.3.5/Lume-Setup.exe"><img src="img/download.svg" width="290" alt="Скачать Lume для Windows"></a>
+  <a href="https://github.com/Shintrix12321/lume-browser/releases/download/v0.4.0/Lume-Setup.exe"><img src="img/download.svg" width="290" alt="Скачать Lume для Windows"></a>
 </p>
 <p align="center">
   <strong>Бесплатно · Windows 10 и 11 x64</strong><br>
-  <a href="https://shintrix12321.github.io/lume-browser/">Сайт Lume</a>　·　<a href="https://github.com/Shintrix12321/lume-browser/releases/tag/v0.3.5">Что нового в 0.3.5</a>　·　<a href="https://github.com/Shintrix12321/lume-browser/issues">Сообщить об ошибке</a>
+  <a href="https://shintrix12321.github.io/lume-browser/">Сайт Lume</a>　·　<a href="https://github.com/Shintrix12321/lume-browser/releases/tag/v0.4.0">Что нового в 0.4.0</a>　·　<a href="https://github.com/Shintrix12321/lume-browser/issues">Сообщить об ошибке</a>
 </p>
 
 ## Выбери настроение
 
-В новой вкладке Lume можно менять обои, стиль часов и часовой пояс. У «Луны» есть живая анимация, а на любом фоне можно включить звездопад. Под поиском помещаются пять любимых сайтов.
+Поставь поиск слева или справа. Портрет переместится на противоположную сторону и отразится зеркально. Выбери один из десяти фонов, стиль часов и часовой пояс. У «Луны» есть живая анимация, а на любом фоне можно включить звездопад. Под поиском помещаются пять любимых сайтов.
 
 | Луна | Сакура | Первый снег |
 | :---: | :---: | :---: |
@@ -18,9 +18,25 @@
 | **Затмение** | **Лепестки** | **Сумерки** |
 | [![Затмение](img/1.jpg)](img/1.jpg) | [![Лепестки](img/3.jpg)](img/3.jpg) | [![Сумерки](img/4.jpg)](img/4.jpg) |
 
+| Янтарь · поиск слева | Сирень · поиск справа |
+| :---: | :---: |
+| [![Янтарь](img/7.jpg)](img/7.jpg) | [![Сирень](img/8.jpg)](img/8.jpg) |
+| **Нефрит** | **Серебро** |
+| [![Нефрит](img/9.jpg)](img/9.jpg) | [![Серебро](img/10.jpg)](img/10.jpg) |
+
+## Окна и расширения
+
+Нажми **Ctrl+N** или выбери **Новое окно**. Потяни вкладку вниз и отпусти, чтобы открыть её отдельно. Перенеси её на панель другого окна, чтобы объединить вкладки. Во всех окнах доступны общие настройки, история и закладки.
+
+В разделе **Настроить → Расширения** можно добавить совместимое расширение Manifest V3 по ссылке из Chrome Web Store или из распакованной папки. Перед установкой проверь разрешения. Некоторые API и всплывающие панели Chrome недоступны в WebView2.
+
+| Расширения | Часы и положение поиска |
+| :---: | :---: |
+| [![Расширения](img/extensions.jpg)](img/extensions.jpg) | [![Настройки главной](img/clocks.jpg)](img/clocks.jpg) |
+
 ## Первый запуск
 
-1. Скачай [Lume-Setup.exe](https://github.com/Shintrix12321/lume-browser/releases/download/v0.3.5/Lume-Setup.exe), запусти его и выбери папку установки.
+1. Скачай [Lume-Setup.exe](https://github.com/Shintrix12321/lume-browser/releases/download/v0.4.0/Lume-Setup.exe), запусти его и выбери папку установки.
 2. Выбери поисковик и обои. Если хочешь, перенеси закладки и историю из другого браузера.
 3. Чтобы заняться переносом позже, открой **Настроить → Общие → Перенос данных**.
 
@@ -32,7 +48,7 @@
 
 ## Обновление
 
-Закрой Lume через **Выход** в меню значка рядом с часами Windows. Запусти [последний установщик](https://github.com/Shintrix12321/lume-browser/releases/download/v0.3.5/Lume-Setup.exe). Настройки и закладки хранятся отдельно от программы.
+Закрой Lume через **Выход** в меню значка рядом с часами Windows. Запусти [последний установщик](https://github.com/Shintrix12321/lume-browser/releases/download/v0.4.0/Lume-Setup.exe). Настройки и закладки хранятся отдельно от программы.
 
 ---
 

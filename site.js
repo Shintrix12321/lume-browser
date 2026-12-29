@@ -30,7 +30,7 @@ function drawSky() {
   }
 }
 new ResizeObserver(drawSky).observe(stars);
-const shots = [['2','Сакура'],['luna','Луна'],['1','Затмение'],['3','Лепестки'],['4','Сумерки'],['6','Первый снег']];
+const shots = [['8','Сирень'],['7','Янтарь'],['9','Нефрит'],['10','Серебро'],['2','Сакура'],['luna','Луна'],['1','Затмение'],['3','Лепестки'],['4','Сумерки'],['6','Первый снег']];
 const screenImage = find('#screen'), choices = find('.choices');
 let index = 0;
 function appear(element) {
@@ -51,6 +51,7 @@ shots.forEach(([id,name],i)=>{
   button.setAttribute('aria-label',name);
   button.setAttribute('aria-pressed',String(i===0));
   button.style.backgroundImage='url(img/'+id+'.jpg)';
+  if(['7','9'].includes(id))button.style.backgroundPosition='right 32%';
   button.onclick=()=>selectShot(i);
   choices.append(button);
 });

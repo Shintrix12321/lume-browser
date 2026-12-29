@@ -20,7 +20,7 @@
     <nav aria-label="Главное меню">
       <a class="brand" href="#top"><img src="img/mark.png" width="46" height="46" alt="">Lume</a>
       <div class="links"><a href="#gallery">Оформление</a><a href="#features">Возможности</a><a href="#questions">Вопросы</a></div>
-      <a class="mini" download="Lume-Setup.exe" href="https://github.com/Shintrix12321/lume-browser/releases/download/v0.3.5/Lume-Setup.exe"><svg aria-hidden="true"><use href="#download"/></svg> Скачать</a>
+      <a class="mini" download="Lume-Setup.exe" href="https://github.com/Shintrix12321/lume-browser/releases/download/v0.4.0/Lume-Setup.exe"><svg aria-hidden="true"><use href="#download"/></svg> Скачать</a>
     </nav>
   </header>
   <main>
@@ -28,21 +28,21 @@
       <div class="space" aria-hidden="true"><canvas id="stars"></canvas><div class="glow"></div><div class="orbit"></div><div class="orbit second"></div></div>
       <div class="intro">
         <h1 id="headline">Браузер <em>в твоём стиле</em></h1>
-        <p>Анимированные обои, любимые сайты и настройки приватности. <br>Собери свою стартовую страницу в Lume.</p>
-        <a class="cta" download="Lume-Setup.exe" href="https://github.com/Shintrix12321/lume-browser/releases/download/v0.3.5/Lume-Setup.exe"><svg aria-hidden="true"><use href="#windows"/></svg>Скачать Lume</a>
-        <small>Windows 10 и 11 <i></i> x64 <i></i> 9,8 МБ</small>
+        <p>Десять портретов, поиск с любой стороны и расширения. <br>Перетаскивай вкладки между окнами Lume.</p>
+        <a class="cta" download="Lume-Setup.exe" href="https://github.com/Shintrix12321/lume-browser/releases/download/v0.4.0/Lume-Setup.exe"><svg aria-hidden="true"><use href="#windows"/></svg>Скачать Lume</a>
+        <small>Windows 10 и 11 <i></i> x64 <i></i> 10,6 МБ</small>
       </div>
       <figure id="gallery" aria-label="Обои на главной странице Lume">
         <div class="slides">
           <button type="button" class="prev round" aria-label="Предыдущие обои"><svg><use href="#arrow"/></svg></button>
           <button type="button" class="frame" title="Открыть скриншот" aria-label="Увеличить скриншот">
-            <img id="screen" src="img/2.jpg" alt="Новая вкладка Lume с обоями «Сакура»" width="1440" height="850" fetchpriority="high">
+            <img id="screen" src="img/8.jpg" alt="Новая вкладка Lume с обоями «Сирень»" width="1440" height="850" fetchpriority="high">
           </button>
           <button type="button" class="next round" aria-label="Следующие обои"><svg><use href="#arrow"/></svg></button>
         </div>
         <figcaption>
           <div class="choices" aria-label="Выбери обои"></div>
-          <span aria-live="polite" id="wallname">Сакура</span>
+          <span aria-live="polite" id="wallname">Сирень</span>
         </figcaption>
       </figure>
     </section>
@@ -51,7 +51,10 @@
         <h2 id="tools">Как устроен <em>Lume</em></h2>
         <div class="modes">
           <button aria-pressed="true" data-image="clocks"><span>Главная страница</span><svg><use href="#arrow"/></svg>
-            <small>Выбери один из шести портретов, стиль часов и часовой пояс. Добавь до пяти любимых сайтов под строкой поиска.</small>
+            <small>Выбери один из десяти портретов, стиль часов и часовой пояс. Поставь поиск слева или справа. Портрет зеркально переместится на другую сторону.</small>
+          </button>
+          <button aria-pressed="false" data-image="extensions"><span>Расширения</span><svg><use href="#arrow"/></svg>
+            <small>Найди расширение в Chrome Web Store и нажми «Установить в Lume» рядом с адресом. Проверь разрешения перед установкой. Управляй совместимыми расширениями Manifest V3 в настройках.</small>
           </button>
           <button aria-pressed="false" data-image="privacy"><span>Приватность</span><svg><use href="#arrow"/></svg>
             <small>Управляй фильтрами рекламы и трекеров по отдельности. Включи режим «Только HTTPS» и решай, каким сайтам разрешить доступ к камере.</small>
@@ -71,19 +74,21 @@
       <details id="verify"><summary>Как проверить установщик?</summary>
         <p>Открой PowerShell в папке со скачанным файлом и выполни команду <code>Get-FileHash .\Lume-Setup.exe -Algorithm SHA256</code></p>
         <p>Сравни результат с SHA-256 этой версии. Если значения отличаются, не запускай файл.
-          <code id="sha256">C29E357507B61A13ED2282A6DB208F59675674F454D3797DDC7DFC5245285C72</code>
+          <code id="sha256">24AFE57341324297948D2172EFE841E4C6C40DF93480570FC52D588173F9B65F</code>
           Установщик без цифровой подписи. Совпадение контрольной суммы подтверждает соответствие файла этой сборке.</p>
       </details>
       <details><summary>Как установить Lume?</summary><p>Скачай Lume-Setup.exe и открой его. Выбери папку и нужные ярлыки, затем нажми «Установить Lume». Браузер работает в Windows 10 и 11 x64. Если на компьютере нет WebView2, установщик предложит открыть страницу Microsoft.</p></details>
-      <details><summary>Как поменять обои и часы?</summary><p>На новой вкладке нажми «Настроить». В разделе «Вид» выбери портрет, а в разделе «Главная» — часы и их расположение. У портрета «Луна» можно включить моргание и движение волос. Звездопад доступен с любыми обоями.</p></details>
+      <details><summary>Как перенести вкладку в другое окно?</summary><p>Нажми Ctrl+N, чтобы открыть новое окно. Перетащи вкладку на его верхнюю панель или отпусти за пределами панели, чтобы создать отдельное окно. История, закладки и настройки общие.</p></details>
+      <details><summary>Какие расширения поддерживаются?</summary><p>Открой «Настроить → Расширения». Вставь ссылку из Chrome Web Store или выбери распакованную папку с manifest.json. Lume работает на WebView2, поэтому часть API Chrome и всплывающие панели расширений могут быть недоступны.</p></details>
+      <details><summary>Как поменять обои и часы?</summary><p>На новой вкладке нажми «Настроить». В разделе «Вид» выбери портрет, а в разделе «Главная» — положение поиска, вид и расположение часов. У портрета «Луна» можно включить моргание и движение волос. Звездопад доступен с любыми обоями.</p></details>
       <details><summary>Как перенести данные после первого запуска?</summary><p>Открой «Настроить → Общие → Перенос данных». Закрой исходный браузер и выбери его профиль. В историю поместится до 500 посещений. Для переноса паролей выбери экспортированный CSV. После переноса удали файл, поскольку в нём пароли хранятся открыто.</p></details>
       <details><summary>Как обновить браузер?</summary><p>Нажми правой кнопкой на значок Lume рядом с часами Windows и выбери «Выход». Скачай установщик с этой страницы и запусти обновление. Настройки и закладки хранятся отдельно от программы.</p></details>
     </section>
     <section class="outro">
       <img src="img/mark.png" width="72" height="72" alt="">
       <h2>Открой <em>Lume</em></h2>
-      <a class="cta" href="https://github.com/Shintrix12321/lume-browser/releases/download/v0.3.5/Lume-Setup.exe" download="Lume-Setup.exe"><svg><use href="#windows"/></svg>Скачать Lume</a>
-      <small>Версия 0.3.5 <i></i> Windows x64</small>
+      <a class="cta" href="https://github.com/Shintrix12321/lume-browser/releases/download/v0.4.0/Lume-Setup.exe" download="Lume-Setup.exe"><svg><use href="#windows"/></svg>Скачать Lume</a>
+      <small>Версия 0.4.0 <i></i> Windows x64</small>
     </section>
   </main>
   <footer class="wrap"><a class="brand" href="#top"><img src="img/mark.png" width="40" height="40" alt="">Lume</a><a href="#top">Наверх ↑</a></footer>

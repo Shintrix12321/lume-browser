@@ -99,3 +99,6 @@ body:has(dialog[open]){overflow:hidden}
  h2{font-size:42px}.modes small,.faq p{font-size:15px}.faq h2{margin-bottom:30px}.outro{margin-top:50px;padding-bottom:58px}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+@media(max-width:950px){.choices{gap:7px}.choices button{width:clamp(28px,6.6vw,48px)}}
+@media(max-width:620px){.choices{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.choices button{width:clamp(30px,10.5vw,47px)}.prev,.next{bottom:-81px}.slides .round{bottom:-81px}}
