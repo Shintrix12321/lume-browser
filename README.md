@@ -1,11 +1,11 @@
 ![Lume — браузер в твоём стиле](img/lume.jpg)
 
 <p align="center">
-  <a href="https://github.com/Shintrix12321/lume-browser/releases/download/v0.4.0/Lume-Setup.exe"><img src="img/download.svg" width="290" alt="Скачать Lume для Windows"></a>
+  <a href="https://github.com/Shintrix12321/lume-browser/releases/download/v0.4.1/Lume-Setup.exe"><img src="img/download.svg" width="290" alt="Скачать Lume для Windows"></a>
 </p>
 <p align="center">
   <strong>Бесплатно · Windows 10 и 11 x64</strong><br>
-  <a href="https://shintrix12321.github.io/lume-browser/">Сайт Lume</a>　·　<a href="https://github.com/Shintrix12321/lume-browser/releases/tag/v0.4.0">Что нового в 0.4.0</a>　·　<a href="https://github.com/Shintrix12321/lume-browser/issues">Сообщить об ошибке</a>
+  <a href="https://shintrix12321.github.io/lume-browser/">Сайт Lume</a>　·　<a href="https://github.com/Shintrix12321/lume-browser/releases/tag/v0.4.1">Что нового в 0.4.1</a>　·　<a href="https://github.com/Shintrix12321/lume-browser/issues">Сообщить об ошибке</a>
 </p>
 
 ## Выбери настроение
@@ -28,7 +28,7 @@
 
 Нажми **Ctrl+N** или выбери **Новое окно**. Потяни вкладку вниз и отпусти, чтобы открыть её отдельно. Перенеси её на панель другого окна, чтобы объединить вкладки. Во всех окнах доступны общие настройки, история и закладки.
 
-В разделе **Настроить → Расширения** можно добавить совместимое расширение Manifest V3 по ссылке из Chrome Web Store или из распакованной папки. Перед установкой проверь разрешения. Некоторые API и всплывающие панели Chrome недоступны в WebView2.
+В разделе **Настроить → Расширения** можно добавить совместимое расширение Manifest V3 по ссылке из Chrome Web Store или из распакованной папки. Перед установкой проверь разрешения. Нажми на пазл рядом с адресом, чтобы закрепить расширение булавкой. Правый клик по закреплённому значку открывает управление. Некоторые API и всплывающие панели Chrome недоступны в WebView2.
 
 | Расширения | Часы и положение поиска |
 | :---: | :---: |
@@ -36,7 +36,7 @@
 
 ## Первый запуск
 
-1. Скачай [Lume-Setup.exe](https://github.com/Shintrix12321/lume-browser/releases/download/v0.4.0/Lume-Setup.exe), запусти его и выбери папку установки.
+1. Скачай [Lume-Setup.exe](https://github.com/Shintrix12321/lume-browser/releases/download/v0.4.1/Lume-Setup.exe), запусти его и выбери папку установки.
 2. Выбери поисковик и обои. Если хочешь, перенеси закладки и историю из другого браузера.
 3. Чтобы заняться переносом позже, открой **Настроить → Общие → Перенос данных**.
 
@@ -48,7 +48,7 @@
 
 ## Обновление
 
-Закрой Lume через **Выход** в меню значка рядом с часами Windows. Запусти [последний установщик](https://github.com/Shintrix12321/lume-browser/releases/download/v0.4.0/Lume-Setup.exe). Настройки и закладки хранятся отдельно от программы.
+Закрой Lume через **Выход** в меню значка рядом с часами Windows. Запусти [последний установщик](https://github.com/Shintrix12321/lume-browser/releases/download/v0.4.1/Lume-Setup.exe). Настройки и закладки хранятся отдельно от программы.
 
 ---
 
